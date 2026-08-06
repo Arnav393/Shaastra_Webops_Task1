@@ -1,73 +1,68 @@
-import {
-  Mail,
-  MapPin,
-  Phone,
-  X,
-} from 'lucide-react';
-import {Link }from 'react-router-dom';
+import { Mail, MapPin, Phone, X } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const data = {
-  facebookLink: 'https://facebook.com/vergestore',
-  instaLink: 'https://instagram.com/vergestore',
-  twitterLink: 'https://twitter.com/vergestore',
-  githubLink: 'https://github.com/vergestore',
-  dribbbleLink: 'https://dribbble.com/vergestore',
+  facebookLink: "https://facebook.com/vergestore",
+  instaLink: "https://instagram.com/vergestore",
+  twitterLink: "https://twitter.com/vergestore",
+  githubLink: "https://github.com/vergestore",
+  dribbbleLink: "https://dribbble.com/vergestore",
   services: {
-    webdev: '/store-builder',
-    webdesign: '/themes',
-    marketing: '/marketing-tools',
-    googleads: '/pos-system',
+    webdev: "/store-builder",
+    webdesign: "/themes",
+    marketing: "/marketing-tools",
+    googleads: "/pos-system",
   },
   about: {
-    history: '/about-us',
-    team: '/leadership',
-    handbook: '/press',
-    careers: '/careers',
+    history: "/about-us",
+    team: "/leadership",
+    handbook: "/press",
+    careers: "/careers",
   },
   help: {
-    faqs: '/help-center',
-    support: '/community-forums',
-    livechat: '/contact-support',
+    faqs: "/help-center",
+    support: "/community-forums",
+    livechat: "/contact-support",
   },
   contact: {
-    email: 'support@vergestore.com',
-    phone: '1-800-VERGE-11',
-    address: 'San Francisco, CA, USA',
+    email: "support@vergestore.com",
+    phone: "1-800-VERGE-11",
+    address: "San Francisco, CA, USA",
   },
   company: {
-    name: 'VergeStore',
+    name: "VergeStore",
     description:
-      'The global commerce platform that lets you start, grow, and manage a business. Experience the best in online retail.',
-    logo: 'https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=100&h=100&fit=crop',
+      "The global commerce platform that lets you start, grow, and manage a business. Experience the best in online retail.",
+    logo: "https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=100&h=100&fit=crop",
   },
 };
 
 const socialLinks = [
   // { icon: Facebook, label: 'Facebook', href: data.facebookLink },
   // { icon: Instagram, label: 'Instagram', href: data.instaLink },
-  { icon: X, label: 'X', href: data.twitterLink },
+  { icon: X, label: "X", href: data.twitterLink },
   // { icon: Github, label: 'GitHub', href: data.githubLink },
   // { icon: Dribbble, label: 'Dribbble', href: data.dribbbleLink },
 ];
 
 const aboutLinks = [
-  { text: 'About Us', href: data.about.history },
-  { text: 'Leadership', href: data.about.team },
-  { text: 'Press', href: data.about.handbook },
-  { text: 'Careers', href: data.about.careers },
+  { text: "About Us", href: data.about.history },
+  { text: "Leadership", href: data.about.team },
+  { text: "Press", href: data.about.handbook },
+  { text: "Careers", href: data.about.careers },
 ];
 
 const serviceLinks = [
-  { text: 'Store Builder', href: data.services.webdev },
-  { text: 'Themes', href: data.services.webdesign },
-  { text: 'Marketing Tools', href: data.services.marketing },
-  { text: 'POS System', href: data.services.googleads },
+  { text: "Store Builder", href: data.services.webdev },
+  { text: "Themes", href: data.services.webdesign },
+  { text: "Marketing Tools", href: data.services.marketing },
+  { text: "POS System", href: data.services.googleads },
 ];
 
 const helpfulLinks = [
-  { text: 'Help Center', href: data.help.faqs },
-  { text: 'Community Forums', href: data.help.support },
-  { text: 'Contact Support', href: data.help.livechat, hasIndicator: true },
+  { text: "Help Center", href: data.help.faqs },
+  { text: "Community Forums", href: data.help.support },
+  { text: "Contact Support", href: data.help.livechat, hasIndicator: true },
 ];
 
 const contactInfo = [
@@ -82,12 +77,12 @@ export default function Footer4Col() {
       <div className="absolute inset-0 overflow-hidden pointer-events-none -z-10">
         <div className="absolute -bottom-1/2 left-1/2 h-full w-full -translate-x-1/2 rounded-t-[100%] bg-emerald-500/10 blur-[120px]"></div>
       </div>
-      <div className="mx-auto max-w-screen-xl px-4 pt-16 pb-6 sm:px-6 lg:px-8 lg:pt-20">
+      <div className="mx-auto max-w-7xl px-4 pt-16 pb-6 sm:px-6 lg:px-8 lg:pt-20">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           <div>
             <div className="flex justify-center gap-3 sm:justify-start items-center text-zinc-900 dark:text-white">
               <img
-                src={data.company.logo || '/placeholder.svg'}
+                src={data.company.logo || "/placeholder.svg"}
                 alt="logo"
                 className="h-9 w-9 rounded-full object-cover border border-zinc-200 dark:border-zinc-800 shadow-sm"
               />
@@ -117,7 +112,9 @@ export default function Footer4Col() {
 
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-4 lg:col-span-2">
             <div className="text-center sm:text-left">
-              <p className="text-lg font-semibold text-zinc-900 dark:text-white">About Us</p>
+              <p className="text-lg font-semibold text-zinc-900 dark:text-white">
+                About Us
+              </p>
               <ul className="mt-6 space-y-4 text-sm">
                 {aboutLinks.map(({ text, href }) => (
                   <li key={text}>
@@ -133,7 +130,9 @@ export default function Footer4Col() {
             </div>
 
             <div className="text-center sm:text-left">
-              <p className="text-lg font-semibold text-zinc-900 dark:text-white">Our Services</p>
+              <p className="text-lg font-semibold text-zinc-900 dark:text-white">
+                Our Services
+              </p>
               <ul className="mt-6 space-y-4 text-sm">
                 {serviceLinks.map(({ text, href }) => (
                   <li key={text}>
@@ -149,7 +148,9 @@ export default function Footer4Col() {
             </div>
 
             <div className="text-center sm:text-left">
-              <p className="text-lg font-semibold text-zinc-900 dark:text-white">Helpful Links</p>
+              <p className="text-lg font-semibold text-zinc-900 dark:text-white">
+                Helpful Links
+              </p>
               <ul className="mt-6 space-y-4 text-sm">
                 {helpfulLinks.map(({ text, href, hasIndicator }) => (
                   <li key={text}>
@@ -171,7 +172,9 @@ export default function Footer4Col() {
             </div>
 
             <div className="text-center sm:text-left">
-              <p className="text-lg font-semibold text-zinc-900 dark:text-white">Contact Us</p>
+              <p className="text-lg font-semibold text-zinc-900 dark:text-white">
+                Contact Us
+              </p>
               <ul className="mt-6 space-y-4 text-sm">
                 {contactInfo.map(({ icon: Icon, text, isAddress }) => (
                   <li key={text}>
@@ -181,9 +184,7 @@ export default function Footer4Col() {
                     >
                       <Icon className="h-5 w-5 shrink-0 text-emerald-600 dark:text-emerald-400" />
                       {isAddress ? (
-                        <address className="not-italic flex-1">
-                          {text}
-                        </address>
+                        <address className="not-italic flex-1">{text}</address>
                       ) : (
                         <span className="flex-1">{text}</span>
                       )}

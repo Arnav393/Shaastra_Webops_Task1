@@ -1,13 +1,12 @@
-import'./App.css'
-import globe3D from './components/Hero'
+import "./App.css";
+import Globe3D from "./components/Hero"; //Pascal casing should be followed.
 function App() {
-
   return (
-    
-    <globe3D />
-
-    
-  )
+    <Globe3D /> //Pascal casing should be followed.
+  );
 }
 
-export default app
+export default App;
+{
+  /*"app" should be capitalized to "App" to match the import statement. */
+}

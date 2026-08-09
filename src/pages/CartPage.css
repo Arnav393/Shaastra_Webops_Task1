@@ -123,3 +123,36 @@
 .checkout-btn:hover {
   background: #16a34a;
 }
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+
+.quantity-btn {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 6px;
+  background: white;
+  color: #111827;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.quantity-btn:hover {
+  background: #e5e7eb;
+}
+
+.quantity {
+  min-width: 25px;
+  text-align: center;
+  font-weight: bold;
+  color: white;
+}

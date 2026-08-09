@@ -4,12 +4,15 @@ import Footer4Col from "../components/ui/footer-4col";
 import { useCart } from "../context/CartContext";
 
 export default function CartPage() {
-  const { cart } = useCart();
+  const { cart, increaseQuantity, decreaseQuantity } = useCart();
 
-  const subtotal = cart.reduce((sum, item) => sum + item.price, 0);
+  const subtotal = cart.reduce(
+    (sum, item) => sum + item.price * item.quantity,
+    0,
+  );
 
   return (
-    <div className="cart-page">
+    <div>
       <Header1 />
 
       <main className="cart-container">
@@ -32,7 +35,28 @@ export default function CartPage() {
 
                   <div className="cart-details">
                     <h3>{item.name}</h3>
+
                     <p>₹{item.price}</p>
+
+                    <div className="quantity-controls">
+                      <button
+                        className="quantity-btn"
+                        onClick={() => decreaseQuantity(item.id)}
+                      >
+                        −
+                      </button>
+
+                      <span className="quantity">{item.quantity}</span>
+
+                      <button
+                        className="quantity-btn"
+                        onClick={() => increaseQuantity(item.id)}
+                      >
+                        +
+                      </button>
+                    </div>
+
+                    <p>Total: ₹{item.price * item.quantity}</p>
                   </div>
                 </div>
               ))}

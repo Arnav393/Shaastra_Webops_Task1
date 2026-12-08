@@ -3,8 +3,8 @@ import { Link } from "react-router-dom";
 import { motion, useMotionTemplate, useMotionValue } from "framer-motion";
 import { cn } from "../lib/utils";
 import { ShoppingCart, Compass } from "lucide-react";
-import Header1 from "./ui/header-1"; //Pascal Casing must be strictly followed for React Components. so "header1" should be "Header1".
-import Footer4Col from "./ui/footer-4col"; //Pascal Casing must be strictly followed for React Components. so "footer4Col" should be "Footer4Col".
+import Header1 from "./ui/header-1";
+import Footer4Col from "./ui/footer-4col";
 
 export default function Hero() {
   const mouseX = useMotionValue(0);
@@ -22,7 +22,7 @@ export default function Hero() {
 
   return (
     <div
-      className="relative min-h-screen w-full bg-gradient-to-br from-indigo-50 via-white to-emerald-50 dark:from-zinc-950 dark:via-zinc-900 dark:to-emerald-950 font-sans text-zinc-900 dark:text-zinc-50 antialiased overflow-x-hidden group"
+      className="relative min-h-screen w-full bg-gradient-to-br from-indigo-50 via-white to-emerald-50 dark:from-zinc-950 dark:via-zinc-900 dark:to-emerald-950 font-sans text-zinc-900 dark:text-zinc-50 antialiased overflow-x-clip group"
       onMouseMove={handleMouseMove}
     >
       <motion.div
@@ -38,7 +38,6 @@ export default function Hero() {
         }}
       />
       <Header1 />
-      {/* According to Pascal Casing "footer4Col" should be "Footer4Col". */}
 
       <section className="relative w-full pt-32 pb-16 md:pt-40 md:pb-20 z-10">
         <div className="absolute top-0 right-0 h-full w-1/2 bg-[radial-gradient(circle_at_70%_30%,_rgba(16,185,129,0.1)_0%,_transparent_60%)] dark:bg-[radial-gradient(circle_at_70%_30%,_rgba(16,185,129,0.15)_0%,_transparent_60%)] pointer-events-none" />
@@ -99,14 +98,12 @@ export default function Hero() {
                 className="h-auto w-full object-cover rounded-xl border border-zinc-200 dark:border-zinc-800 shadow-sm"
               />
             </div>
-            {/* Background glowing effect behind image */}
             <div className="absolute top-1/2 left-1/2 -z-10 h-[60%] w-[80%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-emerald-500/20 dark:bg-emerald-500/10 blur-[100px]" />
           </motion.div>
         </div>
       </section>
       <div className="relative z-10">
         <Footer4Col />{" "}
-        {/* According to Pascal Casing "footer4Col" should be "Footer4Col". */}
       </div>
     </div>
   );

@@ -37,13 +37,7 @@ const data = {
   },
 };
 
-const socialLinks = [
-  // { icon: Facebook, label: 'Facebook', href: data.facebookLink },
-  // { icon: Instagram, label: 'Instagram', href: data.instaLink },
-  { icon: X, label: "X", href: data.twitterLink },
-  // { icon: Github, label: 'GitHub', href: data.githubLink },
-  // { icon: Dribbble, label: 'Dribbble', href: data.dribbbleLink },
-];
+const socialLinks = [{ icon: X, label: "X", href: data.twitterLink }];
 
 const aboutLinks = [
   { text: "About Us", href: data.about.history },
@@ -203,7 +197,7 @@ export default function Footer4Col() {
             </p>
 
             <p className="text-secondary-foreground/70 mt-4 text-sm transition sm:order-first sm:mt-0">
-              &copy; 2025 {data.company.name}
+              &copy; 2026 {data.company.name}
             </p>
           </div>
         </div>

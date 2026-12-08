@@ -11,8 +11,8 @@ export default function LoginPage() {
   const handleLogin = (e: React.FormEvent) => {
     e.preventDefault();
 
-    // Dummy login
     if (username && password) {
+      localStorage.setItem("vergeStoreLoggedIn", "true");
       navigate("/hero");
     } else {
       alert("Please enter username and password");

@@ -98,6 +98,40 @@
     transform: translateY(-2px);
 }
 
+.sales-quantity-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 18px;
+  padding: 6px;
+  border-radius: 40px;
+  background: #10b981;
+}
+
+.sales-quantity-btn {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #047857;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.sales-quantity-btn:hover {
+  background: #d1fae5;
+}
+
+.sales-quantity {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
 @media (max-width: 768px) {
   .sales-container {
     padding: 110px 20px 40px;

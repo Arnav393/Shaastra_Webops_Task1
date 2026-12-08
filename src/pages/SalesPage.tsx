@@ -5,7 +5,7 @@ import Footer4Col from "../components/ui/footer-4col";
 import { useCart } from "../context/CartContext";
 
 export default function SalesPage() {
-  const { addToCart } = useCart();
+  const { cart, addToCart, increaseQuantity, decreaseQuantity } = useCart();
   return (
     <div className="sales-page">
       <Header1 />
@@ -17,25 +17,59 @@ export default function SalesPage() {
         </p>
 
         <div className="products-grid">
-          {Products.map((product) => (
-            <div key={product.id} className="product-card">
-              <img
-                src={product.image}
-                alt={product.name}
-                className="product-image"
-              />
+          {Products.map((product) => {
+            const cartItem = cart.find((item) => item.id === product.id);
 
-              <div className="product-content">
-                <h2 className="product-name">{product.name}</h2>
+            return (
+              <div key={product.id} className="product-card">
+                <img
+                  src={product.image}
+                  alt={product.name}
+                  className="product-image"
+                />
 
-                <p className="product-price">₹{product.price}</p>
+                <div className="product-content">
+                  <h2 className="product-name">{product.name}</h2>
 
-                <button className="add-btn" onClick={() => addToCart(product)}>
-                  Add to Cart
-                </button>
+                  <p className="product-price">₹{product.price}</p>
+
+                  {cartItem ? (
+                    <div
+                      className="sales-quantity-controls"
+                      role="group"
+                      aria-label={`${product.name} quantity`}
+                    >
+                      <button
+                        type="button"
+                        className="sales-quantity-btn"
+                        aria-label={`Decrease ${product.name} quantity`}
+                        onClick={() => decreaseQuantity(product.id)}
+                      >
+                        −
+                      </button>
+                      <span className="sales-quantity">{cartItem.quantity}</span>
+                      <button
+                        type="button"
+                        className="sales-quantity-btn"
+                        aria-label={`Increase ${product.name} quantity`}
+                        onClick={() => increaseQuantity(product.id)}
+                      >
+                        +
+                      </button>
+                    </div>
+                  ) : (
+                    <button
+                      type="button"
+                      className="add-btn"
+                      onClick={() => addToCart(product)}
+                    >
+                      Add to Cart
+                    </button>
+                  )}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </main>
       <Footer4Col />
